@@ -218,7 +218,6 @@ package_absent_list__fedora_workstations:
   - firefox-wayland #not needed since firefox version 121
   - python3-pytelegrambotapi
   - webapp-manager # from kylegospo/webapp-manage copr
-  - remmina
 
 # upgrade packages
 packages_upgrade: false
