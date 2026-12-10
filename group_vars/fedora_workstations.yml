@@ -12,6 +12,7 @@ copr_list__fedora_workstatsions:
   - getpagespeed/wrk #modern HTTP benchmarking tool
   #- trixieua/morewaita-icon-theme
   #- scottames/ghostty
+  - boobaa/dbdelve
 
 # remove copr repos
 copr_absent_list__fedora_workstations:
@@ -212,6 +213,7 @@ package_list__fedora_workstations:
   - papers   #document viewer
   - focus-timer   #pomodoro
   #- deskflow      #synergy/barrier
+  - dbdelve
 
 package_absent_list__fedora_workstations:
   #  - nano
